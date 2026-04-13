@@ -1,0 +1,17 @@
+button{
+    width: 100px;
+    height: 40px;
+    background-color: #39DB4A;
+    border-radius: 15px;
+    border: none;
+    color: white;
+}
+.ota{
+    display: flex;
+    justify-content: space-around;
+}
+.ota1{
+    display: flex;
+    justify-content: space-around;
+    width: 500px;
+}
